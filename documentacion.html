@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Documentación Entorno PHP MVP</title>
+
+	<style>
+	body {
+	  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+	}
+	h1 {
+		background-color: #f0f0f0;
+		text-align: center;
+		color: #410505;
+	}
+
+	h2 {
+		color: #410505;
+	}
+	h3 {
+		color:#6d0404;
+	}
+	h4 {
+		color:#653f3f;
+	}
+	span{
+		color: green;
+	}
+	ol {
+		margin-top: 0;
+		margin-left: 20px;
+		background-color: #f0f0f0;
+		display: inline-block;
+	}
+	li {
+		 padding-left: 5px;
+		 padding-right: 10px;
+	}
+  </style>
+
+</head>
+<body>
+	<H1>ARQUITECTURA DE DESARROLLO MVP & PHP</H1>
+
+	<h2>Creamos la siguiente estructura de carpetas y ficheros</h2>
+	<ol>
+		<li><h3>Carpeta:    models <span>//para las clases</span></h3></li>
+		<li><h3>Carpeta:    public <span>//es la parte publica para el servidor web</span></h3></li>
+		<li><h3>Carpeta:    controller<span>//contine los controladores</span></h3></li>
+		<li><h3>Carpeta:    views<span>//contine las vistas</span></h3></li>
+		<li><h3>Carpeta:    includes<span>//contiene configuracion, templates y bbdd ficheros app.php y funciones.php</span></h3></li>
+		<li><h3>Carpeta:    includes/templates/<span>//contine los templates</span></h3></li>
+		<li><h3>Carpeta:    includes/config/<span>//contine la configuacion a bbbdd database.php</span></h3></li>
+		<li><h3>Carpeta:    public/build/<span>//contine el index y los ficheros compilados or gulpfile</span></h3></li>
+		<li><h3>Carpeta:    public/build/js<span>//contine los ficheros js</span></h3></li>
+		<li><h3>Carpeta:    public/build/img<span>//contine las imagenes</span></h3></li>
+		<li><h3>Carpeta:    public/build/css<span>//contine la hoja destilo</span></h3></li>
+		<li><h3>Carpeta:    public/src/<span>//contine los fuentes</span></h3></li>
+		<li><h3>Carpeta:    public/src/scss<span>//contine los fuentes</span></h3></li>
+		<li><h3>Carpeta:    public/src/js<span>//contine los fuentes</span></h3></li>
+		<li><h3>Carpeta:    public/src/img<span>//contine los fuentes</span></h3></li>
+		<li><h4>Ficheros:   Composer.json y Composer.lock</h4></li>
+		<li><h4>Ficheros:   package.json, package-lock.json, gulpfile.js</h4></li>
+		
+	</ol>
+
+	<h2>Lanzamos la instalación de dependecias</h2>
+	<ol>
+		<li>npm ini         :   <span>//creamos lel fichero package.json</span></li>
+		<li>Composer init   :   <span>//creamos fichero composer.json</span></li>
+		<li>Composer install:   <span>//creamos la carpeta vendor</span></li>
+		<li>npm i           :   <span>//creamos la carpeta node_modules</span></li>
+		<li>npx gulp        :   <span>//craamos la carpeta build dentro de public</span></li>
+	</ol>
+
+	<h2>CREANDO UNA ESTRUCTURA MVP EN EL PROYECTO</h2>
+	<OL>
+		<li>
+			<h3>/Router.php <span>La clase para asignar las rotas y asocialar las funciones</span></h3>
+			<p>verificaremos tambine si existen la dirección</p>
+			<p>Podemos llamar a una funcion de modo dinamica con "call_user_funtion($fn, $this)</p>
+		</li>
+
+	</OL>
+	<p>En index asociamos una url a un controlador</p>
+	<p>$router =   new Router;
+	   $router->get('/admin', [PropiedadController::class, 'index']);</p>
+	</p>    
+	
+
+	<h2>Testing de Proyectos</h2>
+	<p>Cypres Herraminta end to end</p>
+
+	<h2>Deployment</h2>
+	<h3>Hosting que soporta PHP y Mysql</h3>
+	<ol>
+		<li>Vercel</li>
+		<li>AWS</li>
+		<li>Azure</li>
+		<li>BlueHost</li>
+		<li>VPS</li>
+		
+	</ol>
+
+	<h2>Cuenta de correo para enviar</h2>
+	<p>La mejor opcion es instalar con Vendor <span>phpmailer</span> y llamar a una cuenta por ejemplo de google</p>
+	<h3>Cuenta de Google</h3>
+	<p>u9094304418@id.gle</p>
+
+</body>
+</html>

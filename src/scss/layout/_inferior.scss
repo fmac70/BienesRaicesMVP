@@ -1,0 +1,86 @@
+@use    'base/variables' as v;
+@use    'base/mixins' as m;
+
+
+.seccion-inferior {
+    @include m.tablet {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 3rem;
+    }
+}
+
+.entrada-blog{
+    margin-bottom: 2rem;
+    
+    @include m.tablet{
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        gap: 2rem;
+    }
+
+    &:last-of-type {
+        margin-bottom: 0;
+    }
+    
+}
+
+.texto-entrada {
+
+    a{
+        color: v.$negro;
+        display: block;
+        margin-top: 2rem;
+        @include m.tablet {
+            margin-top: 0;
+        }
+    }
+
+    h4 {
+        margin: 0;
+        line-height: 1.4rem;
+        &::after{
+            content: '';
+            display: block;
+            background-color: v.$verde;
+            width: 15rem;
+            height: .5rem;
+            margin-top: 1rem;
+        }
+    }
+
+    span{
+        color: v.$amarillo;
+    }
+
+}
+
+.testimonio {
+    background-color: v.$verde;
+    font-size: 2.4rem;
+    padding: 2rem;
+    border-radius: 2rem;
+    color: v.$blanco;
+
+    blockquote {   
+        padding-left: 5rem;
+        position: relative;
+        
+        &::before {
+            content: '';
+            background-image: url(../img/comilla.svg);
+            background-repeat: no-repeat;
+            height: 8rem;
+            width: 6rem;
+            display: block;
+            position: absolute;
+            left: -2rem;
+
+        }
+    }
+
+    p {
+        color: v.$blanco;
+        text-align: right;
+    }
+}

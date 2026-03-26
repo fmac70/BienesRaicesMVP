@@ -1,0 +1,34 @@
+@use    'variables' as v;
+@use    'mixins' as m;
+
+
+.boton-amarillo {
+    @include m.boton(v.$amarillo, inline-block);
+
+}
+
+.boton-amarillo-block {
+    @include m.boton(v.$amarillo, block);
+    
+    
+
+}
+
+.boton-verde {
+    @include m.boton(v.$verde, inline-block);
+    
+}
+
+.boton-rojo-block {
+    @include m.boton(v.$rojo, block);
+    width: 100%;
+    &:hover {
+        background-color: darken(v.$rojo, 15);
+        //background-color: color.adjust(v.$rojo, $lightness: -5%);
+        
+    }
+}
+
+.boton-verde-block {
+    @include m.boton(v.$verde, block);
+}

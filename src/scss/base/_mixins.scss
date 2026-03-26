@@ -1,0 +1,41 @@
+
+@use    "sass:color";
+@use    'variables' as v;
+
+/** Media Queries **/
+@mixin telefono {
+    @media (min-width: v.$variables) {
+        @content;
+    }
+}
+
+@mixin tablet {
+    @media (min-width: v.$tablet) {
+        @content;
+    }
+}
+  
+@mixin desktop {
+    @media (min-width: v.$desktop) {
+        @content;
+    }
+}
+@mixin grid($columnas, $espaciado ) {
+    display: grid;
+    gap: $espaciado;
+    grid-template-columns: repeat($columnas, 1fr);
+}
+
+@mixin boton($bgColor, $display) {
+    background-color: $bgColor;
+    display: $display;
+    color: v.$blanco;
+    text-decoration: none;
+    font-weight:bold;
+    padding: 1rem 3rem;
+    text-align: center;
+    //margin-top: $separacion/2;
+    margin-top: calc(v.$separacion/2);
+    
+    
+}

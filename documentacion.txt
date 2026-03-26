@@ -1,0 +1,13 @@
+http://localhost/BIENESRAICES/BienesRaicesSimple/index.html
+http://localhost/BIENESRAICES/BienesRaicesSimple/base.html
+
+1   Una vez descomprimido el Inicio. Instalamos las dependencias. Creara el node_module
+    con todas las dependencias.
+    npm i.
+
+2   Lanzamos la tarea de package.json dev. Creara la estructura build y compilarar
+    npm run dev.
+
+
+
+

@@ -1,0 +1,15 @@
+{
+    "name": "32041097g/bienes-raices-php",
+    "description": "Proyecto con POO",
+    "type": "project",
+    "require": {
+        "intervention/image": "^3.11"
+    },
+    "autoload": {
+        "psr-4": {
+            "Model\\" : "./models",
+            "MVC\\" : "./",
+            "Controllers\\" : "./controllers"     
+        }
+    }
+}
